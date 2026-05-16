@@ -42,9 +42,9 @@ This prototype demonstrates:
 ## Architecture
 
 ```
-User Question
-     │
-     ▼
+            User Question
+                │
+                ▼
 ┌─────────────────────────────────────┐
 │           agent.py (Router)         │
 │                                     │
@@ -142,7 +142,7 @@ healthcare-ai-assistant/
 
 ### Prerequisites
 
-- Python 3.11+
+- Python 3.10+
 - [Ollama](https://ollama.com) installed and running
 - [Docker Desktop](https://www.docker.com/products/docker-desktop) (for containerised run)
 - LLaMA3 model pulled: `ollama pull llama3`
@@ -509,7 +509,7 @@ Opens at `http://localhost:8501`. Make sure the FastAPI backend is already runni
 
 A screen recording walkthrough of the application is available here:
 
-[Watch Demo Video](demo_video.mp4)
+[Watch Demo Video](https://youtu.be/Th0aVWRgfUo)
 
 The video covers:
 - Starting the API and Streamlit frontend
@@ -549,5 +549,7 @@ The video covers:
 AI/ML Developer | Python | RAG Systems | Generative AI
 
 GitHub: [https://github.com/Shubhampandey1git](https://github.com/Shubhampandey1git)
+
 LinkedIn: [https://www.linkedin.com/in/shubham-pandey-6a65a524a/](https://www.linkedin.com/in/shubham-pandey-6a65a524a/)
+
 Email: [shubhamppandey1084@gmail.com](mailto:shubhamppandey1084@gmail.com)

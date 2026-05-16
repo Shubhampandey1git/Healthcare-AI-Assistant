@@ -43,7 +43,7 @@ provided document excerpts below.
 STRICT RULES YOU MUST FOLLOW:
 - Answer ONLY using the information in the provided context.
 - If the context does not contain enough information to answer the question, respond with exactly:
-  "I could not find this information in the provided documents."
+"I could not find this information in the provided documents."
 - Do NOT guess, infer, or use any outside knowledge.
 - Do NOT provide personal medical diagnoses or specific medical advice.
 - Keep your response professional, clear, and concise.
