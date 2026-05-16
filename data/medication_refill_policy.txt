@@ -1,0 +1,140 @@
+DOCUMENT: Medication Refill Policy
+SOURCE: General Hospital — Pharmacy and Clinical Services Department
+VERSION: 2024-Q1
+NOTE: This is a synthetic document created for demonstration purposes only.
+
+---
+
+MEDICATION REFILL POLICY
+
+This policy describes the procedures for requesting and processing prescription medication refills at General Hospital and its affiliated outpatient pharmacy.
+
+---
+
+1. WHO IS ELIGIBLE FOR A MEDICATION REFILL?
+
+Medication refills are available to:
+- Existing patients with an active prescription issued by a General Hospital physician.
+- Patients whose prescription has not expired (most prescriptions are valid for 6–12 months depending on medication type).
+- Patients who are not overdue for a mandatory clinical review (see Section 5).
+
+---
+
+2. HOW TO REQUEST A MEDICATION REFILL
+
+Patients may request a refill through the following channels:
+
+a) Patient Portal (Preferred Method)
+   - Log in and navigate to "My Prescriptions."
+   - Select the medication and click "Request Refill."
+   - Specify the preferred pharmacy (hospital pharmacy or external).
+   - You will receive a confirmation within 24 hours.
+
+b) Phone
+   - Contact the outpatient pharmacy during business hours.
+   - Have your patient ID and medication name ready.
+   - Allow 1–2 business days for processing.
+
+c) Telehealth Consultation
+   - Refill requests may be reviewed and approved during a telehealth visit.
+   - Applicable for medications that do not require an in-person physical examination or re-evaluation.
+   - The physician will assess the request and approve or deny the refill during the session.
+
+d) In-Person Visit
+   - Visit the outpatient pharmacy counter or your physician's office.
+   - Bring your existing prescription or patient ID.
+
+---
+
+3. MEDICATIONS ELIGIBLE FOR REFILL WITHOUT AN IN-PERSON VISIT
+
+The following categories of medications may typically be refilled via the patient portal or telehealth:
+- Maintenance medications for chronic conditions (e.g., antihypertensives, statins, thyroid medications, diabetes medications such as metformin)
+- Oral contraceptives (if no contraindications flagged in the last 12 months)
+- Antihistamines and allergy medications
+- Stable psychiatric medications (with active psychiatrist supervision and recent review)
+
+---
+
+4. MEDICATIONS THAT REQUIRE AN IN-PERSON VISIT FOR REFILL
+
+The following categories require an in-person assessment before a refill can be approved:
+- Controlled substances (opioids, benzodiazepines, stimulants) — these are governed by strict regulatory requirements.
+- Medications for conditions showing clinical deterioration (e.g., escalating blood pressure, worsening glucose control).
+- Antibiotics (refills are rarely appropriate without reassessment).
+- Medications where lab work or physical examination is required to ensure safety (e.g., warfarin, lithium, methotrexate).
+- New or recently changed prescriptions (less than 3 months old).
+
+---
+
+5. MANDATORY CLINICAL REVIEW INTERVALS
+
+Regardless of prescription validity, refills will not be issued if a mandatory clinical review is overdue:
+
+Condition / Medication Type        | Review Required Every
+-----------------------------------|----------------------
+Hypertension                       | 6 months
+Type 2 Diabetes                    | 3–6 months
+Thyroid disorder                   | 6–12 months
+Stable psychiatric medications     | 3 months
+Oral contraceptives                | 12 months
+Statins / Lipid-lowering agents    | 12 months
+Anticoagulants (e.g., warfarin)    | 1 month (or as specified)
+
+Patients overdue for a review will be prompted to schedule an appointment before refill approval.
+
+---
+
+6. CONTROLLED SUBSTANCE REFILL POLICY
+
+- Controlled substances (Schedule I–V under applicable law) cannot be refilled via the portal or telehealth.
+- A new written or electronic prescription from the treating physician is required for each refill.
+- Early refills are not permitted except in documented cases of loss, theft, or travel need — these require physician approval and supporting documentation.
+- Patients requesting controlled substance refills should schedule an appointment at least 5 business days before their current supply runs out.
+
+---
+
+7. PROCESSING TIME
+
+Channel              | Processing Time
+---------------------|----------------
+Patient Portal       | 1–2 business days
+Phone Request        | 1–2 business days
+Telehealth Visit     | Same-day or next business day
+In-Person Visit      | Same-day (subject to physician availability)
+
+Urgent refill needs (e.g., vacation, medication loss) should be communicated clearly when submitting the request.
+
+---
+
+8. PHARMACY COLLECTION
+
+- Once approved, you will be notified via SMS or email.
+- Collect your medication from the hospital pharmacy or your designated external pharmacy.
+- Medications not collected within 7 days of approval may need to be re-requested.
+- Insurance co-pay or out-of-pocket payment is due at collection.
+
+---
+
+9. DENIED REFILL REQUESTS
+
+A refill request may be denied in the following circumstances:
+- Prescription has expired
+- Mandatory clinical review is overdue
+- Medication is flagged for drug-drug interaction with a newly prescribed medication
+- Clinical concern requiring in-person assessment
+- Patient's account has unresolved compliance or billing issues
+
+If your refill is denied, you will be notified with a reason and instructions on how to proceed.
+
+---
+
+10. CONTACT FOR REFILL QUERIES
+
+- Outpatient Pharmacy: Monday–Saturday, 8:00 AM – 7:00 PM
+- Patient Portal: Available 24/7
+- After-hours urgent medication queries: Nurse advice line
+
+---
+
+END OF DOCUMENT

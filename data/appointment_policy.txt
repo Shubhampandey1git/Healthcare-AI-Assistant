@@ -1,0 +1,137 @@
+DOCUMENT: Appointment Scheduling Policy
+SOURCE: General Hospital — Patient Services Department
+VERSION: 2024-Q1
+NOTE: This is a synthetic document created for demonstration purposes only.
+
+---
+
+APPOINTMENT SCHEDULING POLICY
+
+This policy outlines how patients can schedule, reschedule, and cancel appointments at General Hospital and its affiliated outpatient clinics.
+
+---
+
+1. HOW TO SCHEDULE AN APPOINTMENT
+
+Patients may schedule appointments through the following channels:
+
+a) Online Patient Portal
+   - Log in at the hospital patient portal (available 24/7).
+   - Select "Schedule Appointment" from the dashboard.
+   - Choose your department, preferred physician, and available date/time slot.
+   - You will receive a confirmation email and SMS within 15 minutes.
+
+b) Phone
+   - Call the central scheduling line during business hours: Monday–Saturday, 8:00 AM to 6:00 PM.
+   - After-hours voicemail is available; calls are returned the next business day.
+
+c) In-Person
+   - Visit the appointment desk at the hospital reception on any weekday.
+   - Walk-in scheduling is subject to availability.
+
+d) Telehealth / Video Consultation
+   - Telehealth appointments can be booked online or by phone.
+   - Available for eligible consultations (see Telehealth Consultation Guidelines).
+
+---
+
+2. AVAILABLE DEPARTMENTS FOR SCHEDULING
+
+The following departments accept scheduled appointments:
+- Cardiology
+- Orthopedics
+- General Medicine
+- Pediatrics
+- Dermatology
+- Gynecology
+- Neurology
+- ENT (Ear, Nose, and Throat)
+- Ophthalmology
+- Psychiatry and Mental Health
+- Physiotherapy
+- Dietetics and Nutrition
+
+For emergency services, patients should proceed directly to the Emergency Department without an appointment.
+
+---
+
+3. NEW PATIENT vs. RETURNING PATIENT
+
+New Patients:
+- Must provide valid photo identification and insurance/health card at first visit.
+- Arrive 20 minutes early to complete registration forms.
+- A referral letter from a primary care physician is required for specialist consultations (Cardiology, Neurology, Orthopedics).
+
+Returning Patients:
+- Can use the express check-in kiosk or the online pre-check-in feature.
+- Medical history already on file; update only if there are changes.
+
+---
+
+4. RESCHEDULING AN APPOINTMENT
+
+- Patients may reschedule at no charge if they give at least 24 hours' notice.
+- Rescheduling can be done via the online portal, by phone, or in person.
+- Same-day rescheduling requests are accommodated based on availability only.
+
+---
+
+5. CANCELLATION POLICY
+
+- Cancellations must be made at least 24 hours before the scheduled appointment.
+- Late cancellations (less than 24 hours' notice) or no-shows may result in a cancellation fee as per hospital policy.
+- Three or more consecutive no-shows without cancellation may result in restrictions on online self-scheduling.
+- Emergency cancellations (due to hospitalization, bereavement, or natural disaster) are exempt from fees upon documentation.
+
+---
+
+6. APPOINTMENT REMINDERS
+
+- Automated reminders are sent via SMS and email 48 hours and 2 hours before each appointment.
+- Patients can confirm, reschedule, or cancel directly from the reminder message.
+- If you have not received a reminder, contact the scheduling office to confirm your appointment.
+
+---
+
+7. PRIORITY AND URGENT APPOINTMENTS
+
+- Patients with urgent but non-emergency conditions may request a priority appointment.
+- Priority slots are available in General Medicine and selected departments on a daily basis.
+- Priority status is determined by clinical need and is assessed by a triage nurse.
+
+---
+
+8. APPOINTMENT WAIT TIMES (APPROXIMATE)
+
+Department                  | Typical Wait Time
+----------------------------|------------------
+General Medicine            | 1–3 days
+Cardiology                  | 5–10 days
+Neurology                   | 7–14 days
+Orthopedics                 | 5–10 days
+Dermatology                 | 3–7 days
+Psychiatry and Mental Health| 7–14 days
+Physiotherapy               | 2–5 days
+Telehealth (any department) | 1–3 days
+
+Wait times are approximate and subject to change based on demand and physician availability.
+
+---
+
+9. PEDIATRIC APPOINTMENTS
+
+- Children under 18 must be accompanied by a parent or legal guardian.
+- Guardian must provide consent documentation for any minor procedures.
+- Pediatric appointments are prioritized for children under 5 years with acute illness.
+
+---
+
+10. CONTACT FOR SCHEDULING QUERIES
+
+- Online Portal: Available 24/7
+- Phone Scheduling Desk: Monday–Saturday, 8:00 AM – 6:00 PM
+- Email queries are answered within one business day.
+
+---
+
+END OF DOCUMENT

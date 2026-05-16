@@ -1,0 +1,140 @@
+DOCUMENT: Patient Privacy and Data Protection Guidelines (HIPAA-Aligned)
+SOURCE: General Hospital — Compliance and Legal Department
+VERSION: 2024-Q1
+NOTE: This is a synthetic document created for demonstration purposes only.
+
+---
+
+PATIENT PRIVACY AND DATA PROTECTION GUIDELINES
+
+General Hospital is committed to protecting the privacy of every patient's health information. These guidelines describe how we collect, use, share, and protect your health data in accordance with applicable privacy regulations, including standards aligned with HIPAA (Health Insurance Portability and Accountability Act) in the United States, and applicable Indian healthcare data protection norms.
+
+---
+
+1. WHAT IS PROTECTED HEALTH INFORMATION (PHI)?
+
+Protected Health Information (PHI) includes any information that can be used to identify a patient and is related to:
+- Past, present, or future physical or mental health condition
+- Healthcare services provided to the individual
+- Past, present, or future payment for healthcare services
+
+PHI can exist in any form: written records, electronic health records (EHR), verbal communications, or medical images.
+
+---
+
+2. HOW WE USE YOUR HEALTH INFORMATION
+
+We may use your PHI for the following purposes without requiring additional written consent:
+
+a) Treatment
+   - Sharing information with your treating physicians, nurses, and care team.
+   - Coordinating care with other healthcare providers, labs, pharmacies, or specialists.
+
+b) Payment
+   - Processing insurance claims and billing on your behalf.
+   - Verifying insurance eligibility and authorization.
+
+c) Healthcare Operations
+   - Quality improvement and auditing
+   - Training and education of clinical staff
+   - Accreditation and licensing compliance
+   - Fraud prevention and detection
+
+---
+
+3. SITUATIONS REQUIRING YOUR WRITTEN CONSENT
+
+We will not share your PHI with third parties without your explicit written authorization in the following situations:
+- Sharing information with employers or employment agencies
+- Sharing information with family members (unless you are incapacitated)
+- Marketing communications
+- Sale of health information
+- Research purposes (unless de-identified or covered under an IRB waiver)
+- Mental health and psychiatric records (additional restrictions apply)
+- HIV/AIDS status
+- Substance use disorder treatment records
+
+---
+
+4. MANDATORY DISCLOSURES (WITHOUT YOUR CONSENT)
+
+In certain situations, the law requires us to disclose PHI even without your authorization:
+- Reporting communicable diseases (e.g., tuberculosis, COVID-19) to public health authorities
+- Reporting suspected child abuse, domestic violence, or elder abuse
+- Court orders or legal subpoenas
+- Reporting gunshot or knife wounds to law enforcement
+- Reporting to workers' compensation programs
+
+You will be informed of such disclosures whenever legally permissible.
+
+---
+
+5. YOUR RIGHTS AS A PATIENT
+
+You have the following rights regarding your health information:
+
+a) Right to Access
+   - You may request a copy of your health records at any time.
+   - Records will be provided within 30 days of the written request.
+   - A nominal fee may apply for physical copies.
+
+b) Right to Amend
+   - You may request corrections to inaccurate or incomplete records.
+   - The hospital may deny the amendment if the record is accurate and complete.
+
+c) Right to Restrict Use
+   - You may request restrictions on how your PHI is used or shared.
+   - We are not obligated to agree to all restrictions but must honor restrictions for services paid out-of-pocket.
+
+d) Right to an Accounting of Disclosures
+   - You can request a list of instances where your PHI was shared outside standard treatment, payment, or operations purposes.
+
+e) Right to File a Complaint
+   - If you believe your privacy rights have been violated, you may file a complaint with the hospital's Privacy Officer or with the appropriate regulatory authority.
+   - You will not be penalized or retaliated against for filing a complaint.
+
+---
+
+6. ELECTRONIC HEALTH RECORDS AND DATA SECURITY
+
+- All electronic health records (EHRs) are stored on encrypted, access-controlled servers.
+- Access to patient records is restricted to authorized personnel only, based on role and need.
+- All access is logged and audited regularly.
+- Data is backed up daily and stored in a secure, geographically separate location.
+- In the event of a data breach, affected patients will be notified within 60 days in accordance with applicable law.
+
+---
+
+7. TELEMEDICINE AND DIGITAL COMMUNICATIONS
+
+- Telemedicine consultations are conducted over secure, encrypted video platforms.
+- Health information shared via the patient portal is encrypted end-to-end.
+- Standard email is not a secure channel for PHI. Do not send sensitive health information via unencrypted email.
+- The hospital's mobile app uses industry-standard security protocols and does not store PHI on your device.
+
+---
+
+8. THIRD-PARTY VENDORS AND BUSINESS ASSOCIATES
+
+Any third-party vendor with access to patient data (e.g., lab systems, billing companies, cloud providers) is required to sign a Business Associate Agreement (BAA) and comply with the same data protection standards as General Hospital.
+
+---
+
+9. STAFF TRAINING AND COMPLIANCE
+
+- All hospital staff undergo mandatory HIPAA and privacy training annually.
+- Violations of this policy may result in disciplinary action, up to and including termination and legal action.
+- The Privacy Officer oversees compliance with these guidelines across all departments.
+
+---
+
+10. CONTACT THE PRIVACY OFFICER
+
+If you have questions about your privacy rights or want to file a complaint:
+- Privacy Officer, General Hospital
+- Contact available at hospital reception or the patient portal
+- Complaints may also be submitted in writing
+
+---
+
+END OF DOCUMENT

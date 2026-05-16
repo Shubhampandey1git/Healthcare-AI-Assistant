@@ -1,0 +1,126 @@
+DOCUMENT: Telehealth Consultation Guidelines
+SOURCE: General Hospital — Digital Health and Telemedicine Department
+VERSION: 2024-Q1
+NOTE: This is a synthetic document created for demonstration purposes only.
+
+---
+
+TELEHEALTH CONSULTATION GUIDELINES
+
+These guidelines explain how telehealth (video and phone consultations) works at General Hospital, including what conditions are suitable, how to prepare, what to expect, and what is not covered.
+
+---
+
+1. WHAT IS TELEHEALTH?
+
+Telehealth refers to the delivery of healthcare services using digital communication technologies — primarily secure video calls or audio-only phone consultations. General Hospital's telehealth service connects you with licensed physicians, nurses, and specialists from the comfort of your home.
+
+Telehealth is not a replacement for emergency care. In a medical emergency, call 112 or go to the nearest emergency room.
+
+---
+
+2. CONDITIONS SUITABLE FOR TELEHEALTH CONSULTATION
+
+Telehealth is appropriate for:
+- Follow-up consultations for existing, stable chronic conditions (e.g., hypertension, diabetes, hypothyroidism)
+- Mild to moderate acute illnesses (e.g., common cold, mild urinary tract infection, rash)
+- Mental health consultations (therapy, psychiatry follow-ups, counseling)
+- Review of lab results or diagnostic reports
+- Medication refill review (for eligible medications — see Medication Refill Policy)
+- Nutritional and dietary counseling
+- Post-discharge follow-ups
+- Second opinion consultations
+- General health queries and lifestyle guidance
+
+---
+
+3. CONDITIONS NOT SUITABLE FOR TELEHEALTH
+
+Telehealth should NOT be used for:
+- Medical emergencies (chest pain, difficulty breathing, stroke symptoms, severe bleeding)
+- Conditions requiring physical examination (e.g., suspected fracture, acute abdominal pain, lymph node assessment)
+- Procedures or interventions (injections, wound suturing, biopsies)
+- Pediatric consultations where physical examination is necessary
+- Prescribing controlled substances for the first time (requires in-person visit)
+- First-time assessments for complex or unclear diagnoses
+- Any situation where the physician determines that a physical exam is clinically necessary
+
+---
+
+4. HOW TO SCHEDULE A TELEHEALTH APPOINTMENT
+
+a) Online Portal: Log in, select "Telehealth Appointment," choose department and time.
+b) Phone: Call scheduling line and request a telehealth slot specifically.
+
+Available hours for telehealth:
+- Monday to Friday: 7:00 AM – 9:00 PM
+- Saturday: 8:00 AM – 5:00 PM
+- Sunday: 9:00 AM – 1:00 PM (General Medicine only)
+
+Typical wait time for a telehealth appointment is 1–3 days. Same-day telehealth slots may be available for General Medicine on weekdays.
+
+---
+
+5. HOW TO PREPARE FOR YOUR TELEHEALTH APPOINTMENT
+
+Before the appointment:
+- Ensure your device (smartphone, tablet, or computer) has a working camera and microphone.
+- Use a stable internet connection (minimum 5 Mbps recommended).
+- Download or access the hospital's telehealth platform via the link provided in your appointment confirmation.
+- Have your medication list, current symptoms, and any recent lab reports ready to discuss or share on screen.
+- Choose a quiet, well-lit, private location.
+- Log in 5 minutes before your scheduled time to test your connection.
+
+During the appointment:
+- Clearly describe your symptoms, duration, and any changes since your last visit.
+- Mention all medications you are currently taking, including over-the-counter drugs and supplements.
+- Ask your physician to clarify anything you do not understand before ending the call.
+- Note down any instructions, follow-up dates, or new prescriptions discussed.
+
+---
+
+6. TECHNICAL SUPPORT
+
+If you experience technical difficulties during your telehealth session:
+- The physician will attempt to switch to a phone-only call.
+- If the consultation cannot be completed due to technical failure, the appointment will be rescheduled at no charge.
+- Contact the telehealth support line for technical issues before or during your session.
+
+---
+
+7. PRESCRIPTIONS DURING TELEHEALTH
+
+- Physicians may issue prescriptions during a telehealth consultation for eligible medications.
+- Prescriptions will be sent electronically to your preferred pharmacy.
+- Controlled substances cannot be newly prescribed via telehealth; refills of existing controlled substances also require in-person visits (see Medication Refill Policy).
+- If a prescription requires laboratory monitoring, the physician will submit an e-referral to the lab simultaneously.
+
+---
+
+8. TELEHEALTH FEES AND INSURANCE
+
+- Telehealth consultation fees are generally equivalent to standard outpatient consultation fees.
+- Most insurance plans covered by General Hospital include telehealth services — verify with your insurer in advance.
+- Self-pay rates are available for uninsured patients.
+- No extra technology charge is levied by the hospital for using the video platform.
+
+---
+
+9. PRIVACY DURING TELEHEALTH
+
+- All video consultations are conducted on a HIPAA-aligned, end-to-end encrypted platform.
+- Sessions are not recorded by default. Recordings require explicit written consent from the patient.
+- Do not use public Wi-Fi for telehealth consultations.
+- The physician will verify your identity at the start of each session.
+
+---
+
+10. AFTER YOUR TELEHEALTH APPOINTMENT
+
+- A visit summary, including the physician's notes and any prescriptions, will be uploaded to your patient portal within 4 hours of the consultation.
+- If a follow-up in-person visit is recommended, the physician will submit a referral during the call.
+- For any concerns after the consultation, contact the nurse advice line or schedule a follow-up appointment.
+
+---
+
+END OF DOCUMENT

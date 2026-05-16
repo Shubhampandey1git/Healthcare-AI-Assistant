@@ -1,0 +1,104 @@
+# docker-compose.yml
+# -------------------
+# Docker Compose lets you define and run multiple containers together.
+# We have two services:
+#   1. api       — our FastAPI healthcare assistant
+#   2. ollama    — the local LLM server
+#
+# Without Compose you'd have to start each container manually and wire
+# them together yourself. Compose does it all with one command:
+#   docker-compose up --build
+
+version: "3.9"
+
+services:
+
+  # ---------------------------------------------------------------------------
+  # Service 1: FastAPI Application
+  # ---------------------------------------------------------------------------
+  api:
+    # build: tells Compose to build the image from our Dockerfile
+    # context: . means use the current directory as the build context
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: healthcare-ai-api
+
+    # Map host port 8000 to container port 8000.
+    # Format: "host_port:container_port"
+    # This is what lets you access http://localhost:8000 from your browser.
+    ports:
+      - "8000:8000"
+
+    # Environment variables passed into the container.
+    # These override the defaults in config.py.
+    # IMPORTANT: OLLAMA_BASE_URL points to the ollama SERVICE NAME, not localhost.
+    # Inside Docker's network, containers talk to each other by service name.
+    # "localhost" inside the api container means the api container itself,
+    # not the ollama container — that's why we use "http://ollama:11434".
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - LLM_MODEL=llama3
+      - EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+      - VECTOR_STORE_DIR=/app/vector_store
+      - CHROMA_COLLECTION_NAME=healthcare_docs
+      - DATA_DIR=/app/data
+      - CHUNK_SIZE=500
+      - CHUNK_OVERLAP=50
+      - TOP_K_RESULTS=4
+      - LOG_LEVEL=INFO
+
+    # Volumes: mount host directories into the container.
+    # This means data and vector_store are PERSISTED on your host machine.
+    # If the container restarts, the ChromaDB index is not lost.
+    # Format: "host_path:container_path"
+    volumes:
+      - ./data:/app/data                     # your .txt documents
+      - ./vector_store:/app/vector_store     # ChromaDB index persists here
+
+    # depends_on: don't start api until ollama container is up.
+    depends_on:
+      - ollama
+
+    # Restart policy: if the container crashes, restart it automatically.
+    restart: unless-stopped
+
+    # Connect to the shared internal network
+    networks:
+      - healthcare-network
+
+  # ---------------------------------------------------------------------------
+  # Service 2: Ollama LLM Server
+  # ---------------------------------------------------------------------------
+  ollama:
+    # Use the official Ollama Docker image — no Dockerfile needed for this one.
+    image: ollama/ollama:latest
+
+    container_name: healthcare-ollama
+
+    # Expose Ollama's API port
+    ports:
+      - "11434:11434"
+
+    # Mount the Ollama models directory from your host machine.
+    # This reuses the models you already downloaded (llama3 ~4.7GB)
+    # so Docker doesn't re-download them.
+    # On Windows the Ollama models are stored in M:\ollama\models
+    # (we saw this in your Ollama logs: OLLAMA_MODELS:M:\\ollama\\models)
+    volumes:
+      - M:\ollama\models:/root/.ollama/models
+
+    restart: unless-stopped
+
+    networks:
+      - healthcare-network
+
+# ---------------------------------------------------------------------------
+# Shared Network
+# ---------------------------------------------------------------------------
+# A custom bridge network so api and ollama can talk to each other by name.
+# Docker's default network works too, but a named network is cleaner.
+networks:
+  healthcare-network:
+    driver: bridge

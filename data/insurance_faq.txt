@@ -1,0 +1,125 @@
+DOCUMENT: Insurance Eligibility and Billing FAQ
+SOURCE: General Hospital — Billing and Insurance Services Department
+VERSION: 2024-Q1
+NOTE: This is a synthetic document created for demonstration purposes only.
+
+---
+
+INSURANCE ELIGIBILITY AND BILLING — FREQUENTLY ASKED QUESTIONS
+
+This document answers the most common questions patients have about insurance coverage, eligibility verification, billing, and related processes at General Hospital.
+
+---
+
+SECTION A: INSURANCE ELIGIBILITY
+
+Q1. How do I know if my insurance is accepted at General Hospital?
+A: General Hospital accepts a wide range of insurance plans including government schemes (e.g., Ayushman Bharat / PMJAY), public sector insurance (e.g., New India Assurance, United India Insurance), and major private insurers (e.g., Star Health, HDFC ERGO, Niva Bupa, ICICI Lombard). A full, up-to-date list of accepted insurers is available at the billing counter and on the patient portal. If in doubt, call the insurance helpdesk before your appointment.
+
+Q2. How does the hospital verify my insurance eligibility?
+A: Eligibility is verified electronically at the time of registration or appointment check-in. You must present:
+  - Your original insurance card or policy number
+  - A valid government-issued photo ID (Aadhaar, PAN, Passport, or Voter ID)
+  - Pre-authorization letter from your insurer, if required for your procedure
+
+Q3. Can I find out my eligibility before arriving at the hospital?
+A: Yes. You can call the billing helpdesk or submit a query through the patient portal at least 48 hours before your appointment. The team will verify your plan and advise whether a pre-authorization is needed.
+
+Q4. What does "in-network" vs. "out-of-network" mean?
+A: In-network means General Hospital has a direct billing agreement with your insurer. You pay only your co-pay or deductible, and the hospital bills the insurer directly. Out-of-network means you pay upfront and claim reimbursement from your insurer independently. The hospital will provide you with an official receipt and itemized bill for reimbursement purposes.
+
+Q5. What if my insurance claim is partially approved or denied?
+A: You will be notified in writing if a claim is partially approved or denied. The notification will include the reason and the amount you are responsible for. You may appeal the denial directly with your insurance company; the hospital's billing team can provide documentation to support your appeal.
+
+---
+
+SECTION B: PRE-AUTHORIZATION
+
+Q6. Which procedures require pre-authorization?
+A: Pre-authorization (also called prior approval) is typically required for:
+  - Elective surgeries and major procedures
+  - MRI, CT scans, and advanced imaging
+  - Specialist referrals for certain plans
+  - Inpatient hospitalizations (planned admissions)
+  - Chemotherapy and radiation therapy
+  - High-cost medications administered in the hospital
+
+Emergency procedures do not require pre-authorization. The hospital will initiate retrospective authorization on your behalf in emergency cases.
+
+Q7. Who is responsible for obtaining pre-authorization?
+A: Both the treating physician and the patient share responsibility. The hospital's insurance coordination team will submit pre-authorization requests on behalf of admitted patients. For outpatient procedures, patients should contact their insurer in advance and present the approval at the time of the procedure.
+
+Q8. How long does pre-authorization take?
+A: Typically 2–5 business days for routine procedures. Urgent or semi-urgent cases may be expedited with physician justification. Emergency cases are handled retrospectively.
+
+---
+
+SECTION C: BILLING AND PAYMENTS
+
+Q9. When will I receive my bill?
+A: For outpatient services, billing occurs on the same day. For inpatient stays, a final itemized bill is provided at the time of discharge. Insurance-covered services may result in an adjusted bill after the insurer processes the claim.
+
+Q10. What payment methods are accepted?
+A: General Hospital accepts:
+  - Cash
+  - Credit and debit cards (Visa, Mastercard, RuPay)
+  - UPI (GPay, PhonePe, Paytm, etc.)
+  - Net banking
+  - Insurance direct billing (cashless)
+  - EMI options for high-value procedures (select banks only)
+
+Q11. What is a co-pay?
+A: A co-pay is the fixed amount you are required to pay out-of-pocket at the time of service, even if your insurance covers the rest. Co-pay amounts vary by plan — typically ranging from ₹200 to ₹2,000 per visit depending on your policy. Check your policy document for your specific co-pay amount.
+
+Q12. Can I get an itemized bill?
+A: Yes. You may request an itemized bill (detailed breakdown of all services and charges) from the billing counter or through the patient portal. This is useful for reimbursement claims or for personal records.
+
+Q13. What happens if I cannot afford my bill?
+A: General Hospital has a financial assistance program for patients who face financial hardship. Speak with a financial counselor at the billing department to discuss:
+  - Payment plans
+  - Fee waivers or reductions (based on eligibility)
+  - Enrollment in government health schemes
+  - NGO or charitable fund referrals
+
+Q14. Are there any services not covered by insurance?
+A: Common exclusions (varies by plan) include:
+  - Cosmetic or aesthetic procedures
+  - Experimental treatments not yet approved
+  - Self-inflicted injuries (in some policies)
+  - Dental (unless specifically included)
+  - Vision (glasses/lenses, unless specifically included)
+  - Dietary supplements and vitamins
+  - Medical certificates and administrative fees
+
+Always check your policy document or call your insurer for a full list of exclusions.
+
+---
+
+SECTION D: CASHLESS HOSPITALIZATION
+
+Q15. How does cashless hospitalization work?
+A: Under cashless hospitalization, the hospital bills your insurer directly. You do not need to pay the covered amount upfront. The process:
+  1. Present your insurance card and pre-authorization letter at admission.
+  2. The hospital submits the claim to the insurer.
+  3. The insurer approves and pays the hospital directly.
+  4. You pay only your co-pay, deductible, or any non-covered amounts.
+
+Q16. What if my insurer rejects the cashless request?
+A: If the insurer rejects cashless processing, you will need to pay the bill yourself and claim reimbursement. The hospital will provide all necessary documentation (itemized bill, discharge summary, prescriptions) to support your reimbursement claim.
+
+---
+
+SECTION E: CONTACT AND SUPPORT
+
+Q17. Who do I contact for billing queries?
+A: Billing and Insurance Helpdesk:
+  - Location: Ground Floor, Administrative Wing
+  - Hours: Monday–Saturday, 8:00 AM – 6:00 PM
+  - Online: Patient portal query form (response within 1 business day)
+
+Q18. Can I dispute a bill?
+A: Yes. Submit a written dispute with your reason and supporting documents to the billing department. Disputes are reviewed within 7 business days. You will not be sent to collections while a dispute is under active review.
+
+---
+
+END OF DOCUMENT
